@@ -1,0 +1,9 @@
+*.tar
+*.img
+*.iso
+*.qcow2
+*.raw
+*.vmdk
+*.vdi
+*.log
+.env
