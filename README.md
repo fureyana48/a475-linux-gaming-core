@@ -1,27 +1,58 @@
-# A475 Linux Gaming Core
+# Linux Gaming
 
-Technical documentation for the Gaming Layer deployed on Lenovo ThinkPad A475.
+**Version:** `v1.1.0`  
+**Status:** STANDARDIZED BASELINE  
+**Scope:** Linux gaming-layer baseline for Fedora KDE and Linux Mint KDE on the ThinkPad A475.
 
-## Scope
-- Fedora Linux 43 KDE Plasma Desktop
-- Linux Mint 22.3
-- Hardware target: AMD PRO A10-9700B, Radeon R7 Graphics, 16 GB RAM
+## Purpose
 
-## Layer Model
+This repository documents a defined technical baseline, configuration model, operational procedures, and validation evidence for its project scope. It follows the repository structure established by `github-repository-template` while retaining project-specific technical material where required.
+
+## Repository Principles
+
+- **Structured:** common documentation follows a predictable layout.
+- **Technical:** documentation is explicit enough for the owner to understand and maintain the system.
+- **Reproducible:** configuration and procedures should be documented as repeatable operations.
+- **Evidence-based:** incomplete work is marked `PENDING` rather than guessed.
+- **Stable by default:** changes should be deliberate, validated, and recorded.
+- **Context-aware:** project-specific files are retained when they serve a real technical purpose.
+
+## Lifecycle
+
+`DISCOVERY → BASELINE → IMPLEMENTATION → VALIDATION → BACKUP → RELEASE → MAINTENANCE`
+
+## Documentation Model
+
 ```text
-A475
-├── Core Layer (frozen)
-│   ├── Fedora 43
-│   └── Mint 22.3
-└── Gaming Layer
-    ├── Mesa / RADV
-    ├── Steam
-    ├── Lutris
-    ├── Wine / DXVK
-    ├── GameMode
-    └── MangoHud
+linux-gaming/
+├── README.md
+├── CHANGELOG.md
+├── VERSION
+├── LICENSE
+├── .gitignore
+├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── CONFIGURATION.md
+│   ├── DEVELOPMENT.md
+│   ├── releases/
+│   │   └── vv1.1.0.md
+│   └── project/
+│       └── project-specific documentation
+└── project-specific directories
 ```
 
-**Status: COMPLETE / VALIDATED**
+The `docs/project/` tree contains the repository's detailed technical material. Operational directories such as `configs/`, `scripts/`, `inventory/`, `validation/`, `policies/`, `templates/`, or `backups/` remain at the repository root when they represent actual project artifacts.
 
-The Gaming Layer does not modify the frozen Core Layer.
+## Current Baseline
+
+**`v1.1.0` — standardized repository baseline.**
+
+The previous repository content has been retained and reorganized where practical. The standardization release changes repository presentation and structure; it does not claim that previously pending technical work is complete.
+
+## Security / Publication Boundary
+
+Never commit credentials, passwords, API tokens, private keys, recovery keys, activation keys, Wi-Fi PSKs, or other secret authentication material. Redact sensitive machine identifiers when publishing raw captures.
+
+## Reference Template
+
+The common repository pattern is based on the owner's `github-repository-template`. This repository may contain additional project-specific structure where required.

@@ -1,19 +1,20 @@
-# Gaming Layer Architecture
+# Architecture
 
-The A475 uses a layered configuration model:
+## Overview
 
-1. Core Layer — frozen OS/system baseline.
-2. Gaming Layer — gaming runtime and performance tooling.
-3. Future workload layers — optional and independently versioned.
+Describe the system as layers and components. Keep the architecture focused on responsibilities and boundaries rather than transient implementation details.
 
-The Gaming Layer uses the AMDGPU kernel driver, Mesa RadeonSI OpenGL, and Mesa RADV Vulkan stack.
+## Layers
 
-Primary runtimes:
-- Steam
-- Lutris
-- Wine
-- DXVK
+1. **Hardware / Platform** — physical host or target platform.
+2. **Core / Operating System** — stable OS and foundational configuration.
+3. **Project Layer** — the configuration or workload documented by this repository.
+4. **Operational Layer** — validation, maintenance, backup, and recovery procedures where applicable.
 
-Performance:
-- GameMode
-- MangoHud
+## Boundaries
+
+Project-specific architecture is documented under `docs/project/`. The root documentation defines the common model; project documents provide the detailed implementation.
+
+## Change Rule
+
+Architectural changes should be recorded in `CHANGELOG.md` and, when significant, in a release note under `docs/releases/`.

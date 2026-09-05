@@ -1,9 +1,27 @@
-*.tar
-*.img
-*.iso
-*.qcow2
-*.raw
-*.vmdk
-*.vdi
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary / generated files
+*.tmp
+*.temp
+*.bak
 *.log
+
+# Local environment / secrets
 .env
+.env.*
+!.env.example
+
+# Archives / large backup artifacts
+*.iso
+*.img
+*.vhd
+*.vhdx
+*.qcow2
+*.zip
+*.7z
